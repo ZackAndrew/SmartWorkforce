@@ -1,4 +1,4 @@
-package com.smartworkforce.config;
+package com.smartworkforce.common;
 
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Info;
