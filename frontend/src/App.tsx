@@ -7,19 +7,19 @@ const venues = [
     id: 1,
     name: "Smart Bistro",
     address: "Rynek 10, Wroclaw",
-    timezone: "Europe/Warszaw",
+    timeZone: "Europe/Warszaw",
   },
   {
     id: 2,
     name: "Central Restaurant",
     address: "Swidnicka 15, Wroclaw",
-    timezone: "Europe/Warszaw",
+    timeZone: "Europe/Warszaw",
   },
   {
     id: 3,
     name: "Schotlander",
     address: "Rynek 7, Wroclaw",
-    timezone: "Europe/Warszaw",
+    timeZone: "Europe/Warszaw",
   },
 ];
 
@@ -36,7 +36,7 @@ function App() {
           key={venue.id}
           name={venue.name}
           address={venue.address}
-          timezone={venue.timezone}
+          timeZone={venue.timeZone}
         />
       ))}
     </div>

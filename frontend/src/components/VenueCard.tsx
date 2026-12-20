@@ -1,7 +1,7 @@
 interface VenueCardProps {
   name: string;
   address: string;
-  timezone: string;
+  timeZone: string;
 }
 
 function VenueCard({ name, address, timeZone }: VenueCardProps) {
